@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="description" content="AttentionLab is a local-first macOS attention instrument. Every app, window, and idle stretch is tracked on your Mac; benches, protocols, and your own agent operate on top of it — bring your own key, nothing leaves your device." />
+<meta name="description" content="AttentionLab is a local-first attention tracker for macOS. It records where your attention actually goes — every app, site, and idle stretch — in a local database that never leaves your Mac. Not just a chart of your hours: connect your own agent — Claude Code, Codex, or an API key — for focus sessions, app-blocking, and a focus score tuned to you." />
 <!-- Social previews: replace https://attentionlab.app/ with your real deployed domain, and add og-image.png (1200x630). -->
 <link rel="canonical" href="https://attentionlab.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AttentionLab" />
 <meta property="og:title" content="AttentionLab — an instrument for your attention" />
-<meta property="og:description" content="A local-first macOS attention instrument. Tracked on your Mac; benches, protocols, and your own agent on top — bring your own key, nothing leaves your device." />
+<meta property="og:description" content="A local-first attention tracker for macOS. It records where your attention goes — all on your Mac, nothing leaves it. Connect your own agent — Claude Code, Codex, or an API key — for focus sessions, app-blocking, and a focus score tuned to you." />
 <meta property="og:url" content="https://attentionlab.app/" />
 <meta property="og:image" content="https://attentionlab.app/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="AttentionLab — an instrument for your attention" />
-<meta name="twitter:description" content="A local-first macOS attention instrument. Bring your own key — nothing leaves your device." />
+<meta name="twitter:description" content="See where your attention actually goes — a local-first tracker for macOS. Your data, your agent or key, nothing leaves your Mac." />
 <meta name="twitter:image" content="https://attentionlab.app/og-image.png" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%232b3a66'/><rect x='30' y='30' width='40' height='40' fill='none' stroke='%23eceae0' stroke-width='6'/><line x1='30' y1='50' x2='70' y2='50' stroke='%23eceae0' stroke-width='3'/><line x1='50' y1='30' x2='50' y2='70' stroke='%23eceae0' stroke-width='3'/><circle cx='50' cy='50' r='7' fill='%23c77a2a'/></svg>" />
 <title>AttentionLab — an instrument for your attention</title>
@@ -49,7 +49,8 @@
   /* hero — technical lead */
   .hero{padding:60px 0 48px}
   .hero h1{font-family:var(--serif);font-weight:400;font-size:60px;line-height:1.03;letter-spacing:-.015em;margin:18px 0 22px;max-width:18ch}
-  .lede{font-size:18px;color:var(--ink-soft);max-width:58ch;margin:0 0 30px}
+  .lede{font-size:18px;color:var(--ink-soft);max-width:58ch;margin:0 0 16px}
+  .lede.sub{font-size:16px;color:var(--ink-faint);margin:0 0 28px}
   .cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
 
   /* pipeline schematic */
@@ -184,59 +185,60 @@
 
 <section class="bleed">
   <div class="wrap hero">
-    <span class="kick">Agent-operated attention instrument · macOS</span>
+    <span class="kick">Local-first attention tracker · macOS</span>
     <h1>An instrument for your attention.</h1>
-    <p class="lede">Benches, protocols, and an agent that holds them. The record — every app, window, and idle stretch, kept on your Mac to the second — is just the substrate. Above it: <em>benches</em> that define your work, <em>protocols</em> that declare the response, and an <em>agent</em> that reads the record and operates both.</p>
+    <p class="lede">AttentionLab records where your attention actually goes all day — every app, site, and idle stretch — in a local database that never leaves your Mac. No account, no cloud, no tracking.</p>
+    <p class="lede sub">More than a chart of your hours: a reading of your focus, tuned to you. Connect an agent you already use — Claude Code, Codex, or your own API key — for focus sessions, app-blocking, and a score that learns what deep work means for <em>you</em>.</p>
     <div class="cta">
       <a href="#install" class="btn">↓ Download for macOS</a>
       <a href="#how" class="btn ghost">How it works</a>
     </div>
-    <span class="meta">Rust · Tauri · SQLite · MCP · local-first · bring-your-own-key</span>
+    <span class="meta">Rust · Tauri · SQLite · MCP · local-first · bring your own agent or key</span>
 
     <div class="pipe" id="how" aria-hidden="true">
-      <div class="stage"><div class="n">01 · record</div><div class="l">activity<br>events</div></div>
-      <div class="stage"><div class="n">02 · bench</div><div class="l">your work<br>contexts</div></div>
-      <div class="stage"><div class="n">03 · protocol</div><div class="l">declared<br>rules</div></div>
-      <div class="stage"><div class="n">04 · agent</div><div class="l">reads the<br>record</div></div>
-      <div class="stage end"><div class="n">05 · act</div><div class="l">sessions,<br>focus, holds</div></div>
+      <div class="stage"><div class="n">01 · track</div><div class="l">every app<br>&amp; idle stretch</div></div>
+      <div class="stage"><div class="n">02 · group</div><div class="l">into your<br>kinds of work</div></div>
+      <div class="stage"><div class="n">03 · commit</div><div class="l">rules, measured —<br>held or drifting</div></div>
+      <div class="stage"><div class="n">04 · agent · optional</div><div class="l">your agent<br>or key</div></div>
+      <div class="stage end"><div class="n">05 · focus</div><div class="l">sessions, blocking,<br>weekly review</div></div>
     </div>
-    <div class="pipecap"><span class="meta">The substrate is deterministic. The agent operates on top of it — through benches you define and protocols you declare.</span></div>
+    <div class="pipecap"><span class="meta">Steps 1–3 run entirely on their own, on your Mac. Step 4 only happens if you connect your own agent — Claude Code, Codex, or an API key.</span></div>
   </div>
 </section>
 
 <section class="bleed">
   <div class="wrap thesis">
     <span class="kick">The principle</span>
-    <h2 style="margin-top:10px">A generic productivity score is measuring the wrong person.</h2>
-    <p>No two people focus the same way, so a fixed rule that groups everyone's activity is wrong before it starts. The full record stays open to the agent, which calibrates to one person: which apps are deep work, what a switch costs, when focus holds. The reading is yours, not the average's — a recovery score for the body, pointed at attention.</p>
+    <h2 style="margin-top:10px">Most trackers judge everyone by the same rule. Yours shouldn't.</h2>
+    <p>A YouTube tutorial on color grading is real work when you're deep in a video edit — and a rabbit hole when you're not. Same site, opposite meaning. A fixed rule that scores every minute the same way is wrong before it starts. AttentionLab ships no verdict: group your work into benches and connect your own agent, and it learns <em>your</em> patterns — what's real work for you, what a context-switch costs, when your focus actually holds. The reading is yours, not the average's.</p>
   </div>
 </section>
 
 <section class="bleed" id="workflow">
   <div class="wrap workflow">
     <div class="head">
-      <span class="kick">Where the work happens</span>
-      <h2>Three building blocks the agent operates.</h2>
-      <p>Tracking time is the floor. What sits above it — the part that changes a day — is a small vocabulary you define once and an agent that holds it against the live record.</p>
+      <span class="kick">The optional layer · bring your own agent or key</span>
+      <h2>Three pieces the agent works with.</h2>
+      <p>Tracking your time is the always-on floor. This part is opt-in: a small vocabulary you set once, plus an agent you connect — Claude Code, Codex, or your own API key — that reads the live record and works with all three.</p>
     </div>
     <div class="terms">
       <div class="term">
         <span class="t">Bench</span>
-        <h3>What a kind of work is made of</h3>
-        <p>A named set of tools and sites that belong to one task. Moving inside a bench isn't a context-switch — the instrument knows the difference between working a problem and leaving it.</p>
+        <h3>A bench is one kind of work</h3>
+        <p>Group the apps and sites that belong to one task. Hopping between them isn't a distraction — AttentionLab knows the difference between working a problem and wandering off.</p>
         <div class="ex">design → Figma · Linear · staging</div>
       </div>
       <div class="term">
         <span class="t">Protocol</span>
-        <h3>A rule, declared once</h3>
-        <p>A condition and a response, written in plain terms. The agent holds it against the record and acts the moment the record warrants it — no dashboard to check, nothing to remember.</p>
-        <div class="ex">if deep-work bench → mute messaging</div>
+        <h3>A rule you hold yourself to</h3>
+        <p>Commit to how you want to work — "under 20 min on social every 2 hours," "90 minutes of deep work before noon." AttentionLab measures it against your real activity and tells you, honestly, whether you held it or drifted.</p>
+        <div class="ex">≤ 20 min on x.com · every 2h → held</div>
       </div>
       <div class="term act">
         <span class="t">Agent</span>
-        <h3>Reads it. Holds it.</h3>
-        <p>Reads the record, the benches, and the protocols through a permissioned tool surface — then operates them. Opens sessions, holds focus, calls the rule. On your key, on your device.</p>
-        <div class="ex">4-tool write surface · audit-logged</div>
+        <h3>Your agent, or your key</h3>
+        <p>Connect an agent you already use — Claude Code or Codex over a local MCP link — or paste your own API key. Either way it reads the record and runs your benches and rules: opening focus sessions, holding focus. Nothing leaves your Mac unless you turn it on.</p>
+        <div class="ex">limited to 4 actions · every one logged</div>
       </div>
     </div>
   </div>
@@ -245,15 +247,15 @@
 <section class="bleed" id="features">
   <div class="features">
     <div class="cell"><span class="ic">Capture</span><h3>The record</h3><p>Foreground app, window title, idle, and lock events, read through the macOS Accessibility API and written to local SQLite. Nothing to start. Nothing to tag.</p></div>
-    <div class="cell"><span class="ic">Calibrate</span><h3>Fitted to one person</h3><p>The model reads the whole record and learns the shape of your work — which apps are deep work, which are noise. The classification is fitted to you, not a template.</p></div>
-    <div class="cell"><span class="ic">Read out</span><h3>Plain-language readings</h3><p>Ask where the day went and get a measured answer: time in focus, number of switches, this week against your baseline.</p></div>
-    <div class="cell"><span class="ic">Bring your key</span><h3>Your account, your egress</h3><p>The agent calls your own LLM key — the app's first and only outbound call, behind an explicit consent toggle. No middleman, no markup.</p></div>
+    <div class="cell"><span class="ic">Calibrate</span><h3>Learns your patterns</h3><p>Connect an agent and it reads the whole record to learn the shape of your work — which apps are deep work, which are noise. Fitted to you, not a template.</p></div>
+    <div class="cell"><span class="ic">Read out</span><h3>Answers in plain language</h3><p>Ask where the day went and get a measured answer: time in focus, number of switches, this week against your own baseline.</p></div>
+    <div class="cell"><span class="ic">Bring your own</span><h3>Bring your own agent or key</h3><p>Use an agent you already have — Claude Code or Codex over a local MCP link — or paste your own API key. Nothing leaves your Mac except through the agent or account you bring. No middleman, no markup.</p></div>
     <div class="cell"><span class="ic">Enforce</span><h3>Focus mode</h3><p>A declared session, enforced — apps hidden through NSWorkspace, sites blocked through a <code>declarativeNetRequest</code> extension. For as long as you set. </p></div>
     <div class="cell"><span class="ic">Logbook</span><h3>The long arc</h3><p>Days roll up into weeks. The calendar of your attention surfaces the patterns you can't feel in the moment — drift, streaks, the slow shape of a quarter.</p></div>
     <div class="cell trace">
       <span class="ic">Trace</span>
       <h3>Focus depth, all day</h3>
-      <p class="sub">Attention sampled as a signal — drawn against your focus threshold, the sage held area above it, and your typical 7-day band. The filament dot is now.</p>
+      <p class="sub">Example day. Attention sampled as a signal — drawn against your focus threshold, the sage held area above it, and your typical 7-day band. The filament dot is now.</p>
       <div class="al-trace-legend">
         <div class="al-legend-item"><span class="al-legend-mark"><span style="position:absolute;left:0;right:0;top:7px;height:1.6px;background:var(--accent)"></span></span><div><div class="al-legend-name">The trace</div><div class="al-legend-desc">Focus depth, sampled</div></div></div>
         <div class="al-legend-item"><span class="al-legend-mark"><span style="position:absolute;left:0;right:0;top:7px;border-top:1.2px dashed var(--accent)"></span></span><div><div class="al-legend-name">Threshold · 60</div><div class="al-legend-desc">Your protocol band</div></div></div>
@@ -302,10 +304,10 @@
 
 <section class="bleed privacy" id="privacy">
   <div class="wrap">
-    <span class="kick">Private by construction</span>
+    <span class="kick">Private by default</span>
     <div class="privgrid">
       <div>
-        <span class="tick">— no egress</span>
+        <span class="tick">— nothing leaves your Mac</span>
         <b>Nothing phones home</b>
         <p>Local servers bind to 127.0.0.1 with bearer-token auth. No outbound connection unless you turn one on, explicitly.</p>
       </div>
